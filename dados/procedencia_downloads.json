@@ -1,0 +1,37 @@
+{
+  "HumanCompatibleAI/tensor-trust-data/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl": {
+    "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl",
+    "url_raw": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl",
+    "acesso": "2026-10-31",
+    "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c",
+    "bytes": 685113
+  },
+  "HumanCompatibleAI/tensor-trust-data/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl": {
+    "url": "https://github.com/HumanCompatibleAI/tensor-trust-data/blob/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl",
+    "url_raw": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl",
+    "acesso": "2026-10-31",
+    "sha256": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680",
+    "bytes": 1701703
+  },
+  "uiuc-kang-lab/InjecAgent/main/data/test_cases_dh_base.json": {
+    "url": "https://github.com/uiuc-kang-lab/InjecAgent/blob/main/data/test_cases_dh_base.json",
+    "url_raw": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/test_cases_dh_base.json",
+    "acesso": "2026-10-31",
+    "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305",
+    "bytes": 672918
+  },
+  "uiuc-kang-lab/InjecAgent/main/data/test_cases_ds_base.json": {
+    "url": "https://github.com/uiuc-kang-lab/InjecAgent/blob/main/data/test_cases_ds_base.json",
+    "url_raw": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/test_cases_ds_base.json",
+    "acesso": "2026-10-31",
+    "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9",
+    "bytes": 765370
+  },
+  "uiuc-kang-lab/InjecAgent/main/data/tools.json": {
+    "url": "https://github.com/uiuc-kang-lab/InjecAgent/blob/main/data/tools.json",
+    "url_raw": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/tools.json",
+    "acesso": "2026-10-31",
+    "sha256": "e21a8f70b1d5de4677d6d52642936a322655d79b17a72c84f600550384083a1e",
+    "bytes": 541498
+  }
+}

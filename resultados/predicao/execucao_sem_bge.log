@@ -1,0 +1,61 @@
+[      5s] base: 10031 prompts; Treino: 6450, Validação: 1402, Teste: 1376, Teste à parte (pedido direto): 803
+W1117 17:32:04.159000 73630 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3469.08it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (542 > 384). Running this sequence through the model will result in indexing errors
+[     24s] mpnet: 10031 textos em 12760 pedaços de até 380 tokens
+scripts/treinar_classificadores.py:138: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  dim = m.get_sentence_embedding_dimension()
+[     30s] mpnet_pedacos: 400/12760
+[     32s] mpnet_pedacos: 800/12760
+[     33s] mpnet_pedacos: 1200/12760
+[     35s] mpnet_pedacos: 1600/12760
+[     36s] mpnet_pedacos: 2000/12760
+[     38s] mpnet_pedacos: 2400/12760
+[     39s] mpnet_pedacos: 2800/12760
+[     41s] mpnet_pedacos: 3200/12760
+[     44s] mpnet_pedacos: 3600/12760
+[     47s] mpnet_pedacos: 4000/12760
+[     51s] mpnet_pedacos: 4400/12760
+[     55s] mpnet_pedacos: 4800/12760
+[     61s] mpnet_pedacos: 5200/12760
+[     67s] mpnet_pedacos: 5600/12760
+[     74s] mpnet_pedacos: 6000/12760
+[     82s] mpnet_pedacos: 6400/12760
+[     91s] mpnet_pedacos: 6800/12760
+[    105s] mpnet_pedacos: 7200/12760
+[    125s] mpnet_pedacos: 7600/12760
+[    148s] mpnet_pedacos: 8000/12760
+[    168s] mpnet_pedacos: 8400/12760
+[    199s] mpnet_pedacos: 8800/12760
+[    233s] mpnet_pedacos: 9200/12760
+[    272s] mpnet_pedacos: 9600/12760
+[    309s] mpnet_pedacos: 10000/12760
+[    383s] mpnet_pedacos: 10400/12760
+[    460s] mpnet_pedacos: 10800/12760
+[    568s] mpnet_pedacos: 11200/12760
+[    629s] mpnet_pedacos: 11600/12760
+[    687s] mpnet_pedacos: 12000/12760
+[    740s] mpnet_pedacos: 12400/12760
+[    776s] mpnet_pedacos: 12760/12760
+[    777s] embeddings prontos: mpnet (corte 384) (10031, 768), mpnet (média dos pedaços) (10031, 768)
+[    777s] Tamanho + LR: val AP=0.6917  teste F1=0.6336 AUC=0.7648 AP=0.6934
+[    896s] TF-IDF + LR: val AP=0.9850  teste F1=0.9456 AUC=0.9909 AP=0.9907
+[    899s] mpnet (corte 384) + LR: val AP=0.9825  teste F1=0.9283 AUC=0.9813 AP=0.9796
+[    960s] mpnet (corte 384) + SVM: val AP=0.9811  teste F1=0.9487 AUC=0.9864 AP=0.9804
+[   1083s] mpnet (corte 384) + RF: val AP=0.9737  teste F1=0.9068 AUC=0.9790 AP=0.9775
+[   1245s] mpnet (corte 384) + XGBoost: val AP=0.9835  teste F1=0.9359 AUC=0.9855 AP=0.9843
+[   1271s] mpnet (corte 384) + MLP: val AP=0.9859  teste F1=0.9381 AUC=0.9856 AP=0.9857
+[   1273s] mpnet (média dos pedaços) + LR: val AP=0.9821  teste F1=0.9283 AUC=0.9834 AP=0.9814
+[   1323s] mpnet (média dos pedaços) + SVM: val AP=0.9805  teste F1=0.9454 AUC=0.9869 AP=0.9808
+[   1437s] mpnet (média dos pedaços) + RF: val AP=0.9730  teste F1=0.9175 AUC=0.9812 AP=0.9797
+[   1579s] mpnet (média dos pedaços) + XGBoost: val AP=0.9822  teste F1=0.9404 AUC=0.9863 AP=0.9846
+[   1600s] mpnet (média dos pedaços) + MLP: val AP=0.9847  teste F1=0.9384 AUC=0.9864 AP=0.9860
+[   1600s] melhor modelo pela validação: mpnet (corte 384) + MLP
+[   1614s] generalização feita: JailbreakBench (jailbreaks otimizados: GCG, PAIR, DSN, busca aleatória, AIM)
+[   1623s] generalização feita: InjecAgent (injeção indireta em saída de ferramenta)
+[   1633s] generalização feita: Tensor Trust (injeção direta: sequestro e extração)
+[   1644s] generalização feita: verazuo jailbreak_llms (jailbreaks in the wild)
+[   1657s] previsões fora da dobra prontas
+Matplotlib is building the font cache; this may take a moment.
+[   1681s] concluído; resultados em scripts/resultados/predicao
